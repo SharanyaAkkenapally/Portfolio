@@ -242,7 +242,7 @@ export default function Home() {
             >
               <div className="glass rounded-xl p-6 border border-purple-500/20">
                 <p className="text-gray-300 leading-relaxed text-center text-lg">
-                  AI Engineer building production-ready agentic systems that coordinate autonomous tasks across marketing, SEO, and data workflows. Skilled in architecting multi-agent architectures, reducing operational overhead and enabling scalable automation for enterprise teams.
+                Data Scientist with experience in building AI systems and agentic architectures. Specialized in designing multi-agent workflows, LLM-powered automation, and scalable ML pipelines that coordinate autonomous tasks and support data-driven decision-making.
                 </p>
               </div>
             </motion.div>
