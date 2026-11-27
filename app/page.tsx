@@ -239,16 +239,6 @@ export default function Home() {
                     unoptimized
                   />
                 </div>
-                {/* Company badge */}
-                <motion.div
-                  className="absolute -bottom-5 left-1/2 -translate-x-1/2 flex items-center gap-2 px-4 py-2 glass rounded-full border border-white/10 shadow-lg shadow-black/50 whitespace-nowrap"
-                  initial={{ opacity: 0, y: 12 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 1.0 }}
-                >
-                  <span className="w-1.5 h-1.5 rounded-full bg-green-400 shadow-sm shadow-green-400/50 animate-pulse" />
-                  <span className="text-xs text-gray-300 font-medium">Associate @ PwC · Toronto</span>
-                </motion.div>
               </div>
 
               {/* Social icons */}
