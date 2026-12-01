@@ -17,7 +17,7 @@ const skillCategories = [
     tagBorder: 'border-blue-500/30',
     tagText: 'text-blue-200',
     iconBg: 'bg-blue-500/20',
-    skills: ['Python', 'SQL', 'Java', 'Data Structures'],
+    skills: ['Python', 'SQL', 'Java'],
   },
   {
     title: 'AI / ML',

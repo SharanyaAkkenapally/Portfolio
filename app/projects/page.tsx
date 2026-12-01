@@ -8,16 +8,15 @@ import { X, Calendar, ChevronDown, ChevronUp, Menu, TrendingUp } from 'lucide-re
 const projects = [
   {
     id: 1,
-    title: 'Retrieval Augmented Generation with LangChain and ChromaDB',
-    date: 'Nov, 2024',
-    shortDescription: 'RAG system for semantic search and context-aware Q&A',
+    title: 'Agentic RAG System for Financial Document Intelligence',
+    date: 'Mar, 2026',
+    shortDescription: 'Agentic RAG over financial reports with two-stage retrieval',
     fullDescription: [
-      'Developed a Retrieval-Augmented Generation system using OpenAI embeddings and Chroma for Semantic Search.',
-      'Preprocessed large documents into chunks, created vector embeddings, and retrieved context for user queries, achieving a query relevance score of 85%.',
-      'Combined OpenAI\'s ChatGPT and embedding models to create a robust pipeline for generating detailed, context-aware answers.',
+      'Built an agentic RAG system using OpenAI Agents SDK over a financial report with an ingestion pipeline (layout-preserving text extraction, font-based section detection, GPT-4o Vision chart description, contextual header enrichment, and vector storage in Qdrant).',
+      'Implemented two-stage retrieval (semantic search + cross-encoder reranking) achieving Faithfulness 4.92/5 and Retrieval Recall 4.24/5 on a G-Eval evaluation suite with custom financial domain rubrics logged to MLflow.',
     ],
-    technologies: ['LangChain', 'ChromaDB', 'OpenAI', 'Python', 'Vector Embeddings', 'RAG'],
-    metrics: ['85% Query Relevance'],
+    technologies: ['OpenAI Agents SDK', 'Qdrant', 'GPT-4o Vision', 'Cross-Encoder Reranking', 'G-Eval', 'MLflow', 'Python', 'RAG'],
+    metrics: ['4.92/5 Faithfulness', '4.24/5 Recall'],
     gradient: 'from-purple-600 to-pink-600',
     accentBorder: 'border-purple-500/30',
     hoverBorder: 'hover:border-purple-500/60',
